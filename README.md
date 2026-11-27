@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/banner-lovskme.png" alt="lovskme — banner tipográfico preto e rosa" width="100%" />
   <br /><br />
-  <samp>minecraft · adaptações · projetos pessoais</samp>
+  <samp>desenvolvimento de cheats · engenharia reversa · game hacking</samp>
 </div>
 
 <br />
