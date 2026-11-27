@@ -6,15 +6,8 @@
 
 <br />
 
-<h3 align="center">meus projetos</h3>
-
 <p align="center">
-  <a href="https://github.com/lovskme/CrewX-Injector"><img src="assets/crewx.svg" alt="CrewX para OneClient — abrir repositório" width="420" /></a>
-  <a href="https://github.com/lovskme/OneLauncher-buff"><img src="assets/onelauncher.svg" alt="OneLauncher — abrir repositório" width="420" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/lovskme?tab=repositories">ver todos os repositórios</a>
+  <img src="assets/estrelas.gif" alt="Estrelas rosas cintilando" width="840" />
 </p>
 
 <br />
