@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.png" alt="lovskme — banner preto e rosa com ilustração de anime" width="100%" />
+  <img src="assets/banner-lovskme.png" alt="lovskme — banner tipográfico preto e rosa" width="100%" />
   <br /><br />
   <samp>minecraft · adaptações · projetos pessoais</samp>
 </div>
